@@ -790,7 +790,7 @@
   },
   {
     "title": "StripedHorse",
-    "link_stage": "https://stripedhorse-bear.webflow.io/",
+    "link_stage": "https://sh-bp.webflow.io",
     "link_live": "https://stripedhorse.digital/",
     "hosting": ["Webflow"],
     "script_host": "Netlify",
