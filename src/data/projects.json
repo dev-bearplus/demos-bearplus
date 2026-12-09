@@ -66,6 +66,7 @@
   {
     "title": "Black Forest",
     "link_stage": "https://bfv-bp.webflow.io/",
+    "link_live": "https://www.blackforest.ventures/",
     "hosting": ["Webflow"],
     "script_host": "",
     "source": ["Github"],
@@ -81,6 +82,7 @@
   {
     "title": "SCS",
     "link_stage": "https://scs-bp.webflow.io/",
+    "link_live": " https://o-scs.com/",
     "hosting": ["Webflow"],
     "script_host": "",
     "source": ["Github"],
@@ -96,6 +98,7 @@
   {
     "title": "Binder Consulting",
     "link_stage": "https://binderconsulting-bp.webflow.io/",
+    "link_live": "https://www.binder-consulting.de/",
     "hosting": ["Webflow"],
     "script_host": "",
     "source": ["Github"],
@@ -266,21 +269,6 @@
     "platform": "Website"
   },
   {
-    "title": "Indorama Ventures",
-    "link_live": "https://nnc.vn/",
-    "hosting": ["LiteSpeed"],
-    "script_host": "",
-    "source": ["LiteSpeed"],
-    "PIC": "",
-    "form_submit": "Wordpress",
-    "img": "/src/assets/thumb/indorama.jpg",
-    "cms": "Wordpress",
-    "creative": "Low",
-    "categorize": "Industry",
-    "publicity": "Public",
-    "platform": "Website"
-  },
-  {
     "title": "Medical Eye Clinic",
     "link_live": "https://meceyeclinic.com/",
     "hosting": ["Hubspot"],
@@ -328,7 +316,6 @@
   {
     "title": "Faybl",
     "link_stage": "https://faybl-bp.webflow.io/",
-    "link_live": "https://www.faybl.com/",
     "hosting": ["Webflow"],
     "script_host": "",
     "source": ["Bitbucket"],
@@ -933,22 +920,6 @@
     "platform": "Website"
   },
   {
-    "title": "EXET",
-    "link_stage": "https://exet-bp.webflow.io/",
-    "link_live": "",
-    "hosting": ["Webflow"],
-    "script_host": "Netlify",
-    "source": ["Webflow"],
-    "PIC": "Liam",
-    "form_submit": "",
-    "img": "/src/assets/thumb/exet.jpg",
-    "cms": "Webflow",
-    "creative": "Low",
-    "categorize": "EduTech",
-    "publicity": "Public",
-    "platform": "Website"
-  },
-  {
     "title": "Berkeley",
     "link_stage": "",
     "link_live": "https://berkeleyinternational.com/",
@@ -961,22 +932,6 @@
     "cms": "Hubspot",
     "creative": "Low",
     "categorize": "Real Epublicity",
-    "publicity": "Public",
-    "platform": "Website"
-  },
-  {
-    "title": "Svarmony",
-    "link_stage": "",
-    "link_live": "https://svarmony.com/",
-    "hosting": ["Hubspot"],
-    "script_host": "",
-    "source": [""],
-    "PIC": "Noah, Kelvin",
-    "form_submit": "",
-    "img": "/src/assets/thumb/svarmony.jpg",
-    "cms": "Hubspot",
-    "creative": "Low",
-    "categorize": "Industry",
     "publicity": "Public",
     "platform": "Website"
   },
@@ -1189,22 +1144,6 @@
     "platform": "Website"
   },
   {
-    "title": "Upinus",
-    "link_stage": "https://upinus.bear.plus/",
-    "link_live": "",
-    "hosting": ["Netlify"],
-    "script_host": "",
-    "source": [""],
-    "PIC": "",
-    "form_submit": "",
-    "img": "/src/assets/thumb/upinus.jpg",
-    "cms": "",
-    "creative": "Low",
-    "categorize": "SaaS",
-    "publicity": "Public",
-    "platform": "Website"
-  },
-  {
     "title": "Weup",
     "link_stage": "https://weup.bear.plus/",
     "link_live": "",
@@ -1237,22 +1176,6 @@
     "platform": "Website"
   },
   {
-    "title": "Techcombank",
-    "link_stage": "https://tcbk.bear.plus/",
-    "link_live": "",
-    "hosting": ["Netlify"],
-    "script_host": "",
-    "source": [""],
-    "PIC": "",
-    "form_submit": "",
-    "img": "/src/assets/thumb/techcombank.jpg",
-    "cms": "",
-    "creative": "Low",
-    "categorize": "Landing",
-    "publicity": "Public",
-    "platform": "Website"
-  },
-  {
     "title": "Masbro",
     "link_stage": "https://masbro.bear.plus/",
     "link_live": "",
@@ -1278,38 +1201,6 @@
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/axum.jpg",
-    "cms": "",
-    "creative": "Low",
-    "categorize": "Landing",
-    "publicity": "Public",
-    "platform": "Website"
-  },
-  {
-    "title": "Meeting Suit",
-    "link_stage": "https://meetingsuit.bear.plus/",
-    "link_live": "",
-    "hosting": ["Netlify"],
-    "script_host": "",
-    "source": [""],
-    "PIC": "",
-    "form_submit": "",
-    "img": "/src/assets/thumb/kiva.jpg",
-    "cms": "",
-    "creative": "Low",
-    "categorize": "SaaS",
-    "publicity": "Public",
-    "platform": "Website"
-  },
-  {
-    "title": "Generali",
-    "link_stage": "https://generali.bear.plus/",
-    "link_live": "",
-    "hosting": ["Netlify"],
-    "script_host": "",
-    "source": [""],
-    "PIC": "",
-    "form_submit": "",
-    "img": "/src/assets/thumb/generali.jpg",
     "cms": "",
     "creative": "Low",
     "categorize": "Landing",
