@@ -3,9 +3,13 @@
     "title": "Ursus",
     "link_stage": "https://ursus-bp.webflow.io/",
     "link_live": "https://www.ursus-e.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Kelvin, Noah, Ray",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/ursus.jpg",
@@ -19,9 +23,13 @@
     "title": "HeronAI",
     "link_stage": "https://heronai.webflow.io/",
     "link_live": "https://www.heronaiapp.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Kelvin, Noah, Ray",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/heronai.jpg",
@@ -35,9 +43,13 @@
     "title": "United Carriers",
     "link_stage": "https://united-carriers-bp.webflow.io/",
     "link_live": "https://unitedcarriers.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Noah, Ray, Kelvin",
     "form_submit": "",
     "img": "/src/assets/thumb/united-carriers.jpg",
@@ -49,11 +61,15 @@
   },
   {
     "title": "Linearity",
-    "link_stage": "https://main--linearity.netlify.app/",
+    "link_stage": "https://linearity-bp.netlify.app/",
     "link_live": "https://www.linearity.io/",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Liam, Kelvin",
     "form_submit": "",
     "img": "/src/assets/thumb/linearity.jpg",
@@ -67,9 +83,13 @@
     "title": "Black Forest",
     "link_stage": "https://bfv-bp.webflow.io/",
     "link_live": "https://www.blackforest.ventures/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Ray, Kelvin",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/black-forest.jpg",
@@ -83,9 +103,13 @@
     "title": "SCS",
     "link_stage": "https://scs-bp.webflow.io/",
     "link_live": " https://o-scs.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Noah",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/scs-solution.jpg",
@@ -99,9 +123,13 @@
     "title": "Binder Consulting",
     "link_stage": "https://binderconsulting-bp.webflow.io/",
     "link_live": "https://www.binder-consulting.de/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Noah, Ray",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/bc.jpg",
@@ -115,9 +143,13 @@
     "title": "EFC",
     "link_stage": "https://efc-bp.webflow.io/",
     "link_live": "https://efconline.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Noah, Ray",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/efc.jpg",
@@ -130,9 +162,13 @@
   {
     "title": "Kestrel Labs",
     "link_stage": "https://kestrellabs-bp.webflow.io/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Kelvin, Noah",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/kestrel-labs.jpg",
@@ -146,9 +182,13 @@
     "title": "Green100",
     "link_stage": "http://green100-bp.webflow.io/",
     "link_live": "https://www.green100.sg/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Liam, Kelvin, Noah",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/green100.jpg",
@@ -162,9 +202,13 @@
     "title": "Mission Plus",
     "link_stage": "https://missionplusstaging.webflow.io/",
     "link_live": "https://www.mission.plus/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Kelvin",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/mission-plus.jpg",
@@ -178,9 +222,13 @@
     "title": "Kudanil",
     "link_stage": "https://kudanil-bp.webflow.io/",
     "link_live": "https://www.kudanil.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Noah",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/kudanil.jpg",
@@ -194,9 +242,13 @@
     "title": "Echofi",
     "link_stage": "https://echofi-bp.webflow.io/",
     "link_live": "https://echofi.ai/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Liam",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/echofi.jpg",
@@ -210,9 +262,13 @@
     "title": "Silana",
     "link_stage": "https://silana-bp.webflow.io/",
     "link_live": "https://www.silana.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Noah",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/silana.jpg",
@@ -225,9 +281,13 @@
   {
     "title": "ClubV",
     "link_stage": "https://clubv-bp.webflow.io/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Kelvin",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/clubv.jpg",
@@ -241,9 +301,13 @@
     "title": "Compsych",
     "link_stage": "https://compsych.webflow.io/",
     "link_live": "https://compsych.konpo.co/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Noah",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/compsych.jpg",
@@ -256,9 +320,13 @@
   {
     "title": "Carmelina Resort",
     "link_live": "https://carmelinaresort.com/",
-    "hosting": ["Directadmin"],
+    "hosting": [
+      "Directadmin"
+    ],
     "script_host": "",
-    "source": ["Directadmin"],
+    "source": [
+      "Directadmin"
+    ],
     "PIC": "Kelvin",
     "form_submit": "Wordpress",
     "img": "/src/assets/thumb/carmelina.jpg",
@@ -271,9 +339,13 @@
   {
     "title": "Medical Eye Clinic",
     "link_live": "https://meceyeclinic.com/",
-    "hosting": ["Hubspot"],
+    "hosting": [
+      "Hubspot"
+    ],
     "script_host": "",
-    "source": ["Hubspot"],
+    "source": [
+      "Hubspot"
+    ],
     "PIC": "",
     "form_submit": "Hubspot",
     "img": "/src/assets/thumb/medical_eye_clinic.jpg",
@@ -286,9 +358,13 @@
   {
     "title": "Phu Cuong Mainstream",
     "link_stage": "https://www.figma.com/design/Fwq3Yp3O9gyTQb4Eh0Ab3g/Phu-Cuong?node-id=970-6433&t=bsgUwrauj2BYJxim-0",
-    "hosting": ["Figma"],
+    "hosting": [
+      "Figma"
+    ],
     "script_host": "",
-    "source": ["Figma"],
+    "source": [
+      "Figma"
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/phu_cuong.jpg",
@@ -301,9 +377,13 @@
   {
     "title": "GoSwitch",
     "link_live": "https://goswitch.com.au/",
-    "hosting": ["Amazon"],
+    "hosting": [
+      "Amazon"
+    ],
     "script_host": "",
-    "source": ["Directadmin"],
+    "source": [
+      "Directadmin"
+    ],
     "PIC": "",
     "form_submit": "Wordpress",
     "img": "/src/assets/thumb/goswitch.jpg",
@@ -316,9 +396,13 @@
   {
     "title": "Faybl",
     "link_stage": "https://faybl-bp.webflow.io/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Kelvin, Noah",
     "form_submit": "",
     "img": "/src/assets/thumb/faybl.jpg",
@@ -332,9 +416,13 @@
     "title": "Colmeia",
     "link_stage": "https://colmeia-bp.webflow.io/",
     "link_live": "https://www.colmeia.cloud/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Noah",
     "form_submit": "",
     "img": "/src/assets/thumb/colmeia.jpg",
@@ -348,25 +436,33 @@
     "title": "Rotimatic",
     "link_stage": "https://rotimatic-bp.myshopify.com/",
     "link_live": "https://rotimatic.com/",
-    "hosting": ["Shopify"],
+    "hosting": [
+      "Shopify"
+    ],
     "script_host": "",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Venn, Noah, Kelvin",
     "form_submit": "",
     "img": "/src/assets/thumb/rotimatic.jpg",
     "cms": "Shopify",
     "creative": "High",
     "categorize": "eCommerce",
-    "publicity" : "Public",
+    "publicity": "Public",
     "platform": "Website"
   },
   {
     "title": "ArmorxAI",
     "link_stage": "https://bp-armorxai.webflow.io/",
     "link_live": "https://www.armorx.ai/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Noah, Kelvin",
     "form_submit": "",
     "img": "/src/assets/thumb/armorxai.jpg",
@@ -380,25 +476,34 @@
     "title": "Pakway",
     "link_stage": "https://pakway-bp.webflow.io/",
     "link_live": "https://www.pakway.net/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Kelvin",
     "form_submit": "",
     "img": "/src/assets/thumb/pakway.jpg",
     "cms": "Webflow",
     "creative": "Medium",
     "categorize": "Landing",
-    "publicity" : "Public",
+    "publicity": "Public",
     "platform": "Website"
   },
   {
     "title": "Valentin Chavel",
     "link_stage": "https://valentin-cheval.netlify.app/",
     "link_live": "https://valentincheval.design/",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": ["Bitbucket", "Github"],
+    "source": [
+      "Bitbucket",
+      "Github"
+    ],
     "PIC": "Liam, Noah",
     "form_submit": "",
     "img": "/src/assets/thumb/vc.jpg",
@@ -412,9 +517,13 @@
     "title": "Whitelight",
     "link_stage": "https://whitelight-bp.webflow.io/",
     "link_live": "https://whitelight-bp.webflow.io/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Kelvin",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/wl.jpg",
@@ -427,9 +536,13 @@
   {
     "title": "SurgeHQ",
     "link_stage": "https://surgehq.webflow.io/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Kelvin, Noah",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/surgehq.jpg",
@@ -443,9 +556,13 @@
     "title": "Secfix",
     "link_stage": "https://secfix.webflow.io/",
     "link_live": "https://www.secfix.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Webflow"],
+    "source": [
+      "Webflow"
+    ],
     "PIC": "Kelvin",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/secfix.jpg",
@@ -459,89 +576,118 @@
     "title": "Konpo",
     "link_stage": "https://konpo.webflow.io/",
     "link_live": "https://www.konpo.studio/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Koma",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/konpo2.png",
     "cms": "Webflow",
     "creative": "High",
     "categorize": "Agency",
-    "publicity" : "White-label",
+    "publicity": "White-label",
     "platform": "Website"
   },
   {
     "title": "Avira",
     "link_stage": "",
     "link_live": "https://aviranaturals.com/",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": ["Bitbucket", "Github"],
+    "source": [
+      "Bitbucket",
+      "Github"
+    ],
     "PIC": "Liam, Kelvin",
     "form_submit": "Hubspot",
     "img": "/src/assets/thumb/avira.jpg",
     "cms": "Prismic",
     "creative": "High",
     "categorize": "Industry",
-    "publicity" : "Public",
+    "publicity": "Public",
     "platform": "Website"
   },
   {
     "title": "Kanak",
     "link_stage": "https://kanak-sample.netlify.app/",
     "link_live": "https://kanaknaturals.com/",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": ["Bitbucket", "Github"],
+    "source": [
+      "Bitbucket",
+      "Github"
+    ],
     "PIC": "Liam, Noah, Koma",
     "form_submit": "Hubspot",
     "img": "/src/assets/thumb/kanak2.png",
     "cms": "Prismic",
     "creative": "High",
     "categorize": "Industry",
-    "publicity" : "Public",
+    "publicity": "Public",
     "platform": "Website"
   },
   {
     "title": "Cargokite",
     "link_stage": "https://cargokite-bp-git.netlify.app/",
     "link_live": "https://cargokite.com/",
-    "hosting": ["Codesphere"],
+    "hosting": [
+      "Codesphere"
+    ],
     "script_host": "",
-    "source": ["Bitbucket", "Github"],
+    "source": [
+      "Bitbucket",
+      "Github"
+    ],
     "PIC": "Liam, Noah",
     "form_submit": "Hubspot",
     "img": "/src/assets/thumb/cargo2.png",
     "cms": "Prismic",
     "creative": "High",
     "categorize": "Industry",
-    "publicity" : "Public",
+    "publicity": "Public",
     "platform": "Website"
   },
   {
     "title": "Spaceship",
     "link_stage": "https://spaceship-bp.netlify.app/",
     "link_live": "https://space-ship.world/",
-    "hosting": ["Codesphere", "Netlify"],
+    "hosting": [
+      "Codesphere",
+      "Netlify"
+    ],
     "script_host": "",
-    "source": ["Bitbucket", "Github"],
+    "source": [
+      "Bitbucket",
+      "Github"
+    ],
     "PIC": "Liam, Koma, Noah",
     "form_submit": "Hubspot",
     "img": "/src/assets/thumb/spaceship.jpg",
     "cms": "Prismic",
     "creative": "Low",
     "categorize": "Industry",
-    "publicity" : "Public",
+    "publicity": "Public",
     "platform": "Website"
   },
   {
     "title": "CaskX",
     "link_stage": "https://caskx-bp.webflow.io/",
     "link_live": "https://www.caskexchange.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Noah, Venn",
     "form_submit": "",
     "img": "/src/assets/thumb/caskx2.jpg",
@@ -555,9 +701,14 @@
     "title": "DashHQ",
     "link_stage": "https://subscription-teal.vercel.app/",
     "link_live": "https://flinkcreative.com/",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": ["Bitbucket", "Github"],
+    "source": [
+      "Bitbucket",
+      "Github"
+    ],
     "PIC": "Noah, Liam, Koma",
     "form_submit": "Hubspot",
     "img": "/src/assets/thumb/dashhq.jpg",
@@ -571,9 +722,13 @@
     "title": "Chocolate Finance",
     "link_stage": "https://chocof-bp.webflow.io/",
     "link_live": "https://chocolatefinance.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/cf.jpg",
@@ -587,9 +742,13 @@
     "title": "Mintlayer",
     "link_stage": "https://mintlayer.webflow.io/",
     "link_live": "https://mintlayer.org/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Noah, Kelvin",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/ml.jpg",
@@ -603,9 +762,13 @@
     "title": "Atomiq",
     "link_stage": "https://atomiq-bp.webflow.io/",
     "link_live": "https://www.atomiqdefi.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Noah, Kelvin",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/atomiq.jpg",
@@ -619,9 +782,13 @@
     "title": "Getleadway",
     "link_stage": "https://bp-getleadway.webflow.io/",
     "link_live": "https://leadway.ai/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "PIC": "Venn, Noah, Ray, Kelvin",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/getleadway.jpg",
@@ -635,9 +802,13 @@
     "title": "Alexandria Ohlinger",
     "link_stage": "https://alexandra1.webflow.io/",
     "link_live": "https://alexandriaohlinger.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Kelvin",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/alex.jpg",
@@ -651,9 +822,13 @@
     "title": "Artbook",
     "link_stage": "https://artbook-bp.webflow.io/",
     "link_live": "https://www.tiemsachartbook.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Noah, Koma",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/artbook.jpg",
@@ -667,9 +842,13 @@
     "title": "Bearpop",
     "link_stage": "https://bearpop.webflow.io/",
     "link_live": "https://bearpop.site/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Noah",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/bearpop2.jpg",
@@ -685,9 +864,13 @@
     "PIC": "Liam, Thomas",
     "img": "/src/assets/thumb/bear-plus.jpg",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": ["Github"],
+    "source": [
+      "Github"
+    ],
     "form_submit": "",
     "cms": "",
     "creative": "High",
@@ -699,9 +882,13 @@
     "title": "YBL",
     "link_stage": "https://ybl-bp.webflow.io/",
     "link_live": "https://www.ybl.ai/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Kelvin",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/ybl.jpg",
@@ -715,9 +902,13 @@
     "title": "Zenliving",
     "link_stage": "",
     "link_live": "https://zen-living.ca/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Thomas",
     "form_submit": "",
     "img": "/src/assets/thumb/zenliving.jpg",
@@ -731,9 +922,14 @@
     "title": "Dekanta",
     "link_stage": "https://dekanta-origin.vercel.app/",
     "link_live": "",
-    "hosting": ["Vercel"],
+    "hosting": [
+      "Vercel"
+    ],
     "script_host": "",
-    "source": ["Bitbucket", "Noah's Github"],
+    "source": [
+      "Bitbucket",
+      "Noah's Github"
+    ],
     "PIC": "Thomas, Noah",
     "form_submit": "",
     "img": "/src/assets/thumb/dekanta.jpg",
@@ -747,9 +943,13 @@
     "title": "Cryptopie",
     "link_stage": "https://cryptopie.webflow.io/",
     "link_live": "https://www.cryptopie-labo.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam",
     "form_submit": "Hubspot",
     "img": "/src/assets/thumb/cryptopie.jpg",
@@ -763,9 +963,13 @@
     "title": "Launchpad",
     "link_stage": "http://launchpad-bp.webflow.io/",
     "link_live": "https://www.wearelaunchpad.io/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam",
     "form_submit": "Hubspot",
     "img": "/src/assets/thumb/launchpad.jpg",
@@ -779,9 +983,13 @@
     "title": "StripedHorse",
     "link_stage": "https://sh-bp.webflow.io",
     "link_live": "https://stripedhorse.digital/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/stripedhorse.jpg",
@@ -795,9 +1003,13 @@
     "title": "TLC Modular",
     "link_stage": "https://tlc-modular-bp.webflow.io/",
     "link_live": "https://www.tlcmodular.com/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Webflow"],
+    "source": [
+      "Webflow"
+    ],
     "PIC": "Thomas",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/tlc.jpg",
@@ -811,9 +1023,13 @@
     "title": "Enrich360",
     "link_stage": "https://enrich360.webflow.io/",
     "link_live": "https://www.enrich360.com.au/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Noah",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/enrich.jpg",
@@ -827,9 +1043,13 @@
     "title": "Tomsoft",
     "link_stage": "",
     "link_live": "https://www.tomsoft.com.au/",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Thomas",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/tomsoft.jpg",
@@ -843,9 +1063,13 @@
     "title": "Wabisoul",
     "link_stage": "https://wabisoul.webflow.io/",
     "link_live": "",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam, Thomas",
     "form_submit": "",
     "img": "/src/assets/thumb/wabisoul.jpg",
@@ -859,9 +1083,13 @@
     "title": "Abodos",
     "link_stage": "https://abodos-bp.webflow.io/",
     "link_live": "",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Bitbucket"],
+    "source": [
+      "Bitbucket"
+    ],
     "PIC": "Liam",
     "form_submit": "",
     "img": "/src/assets/thumb/abodos.jpg",
@@ -875,9 +1103,13 @@
     "title": "BCG FCT",
     "link_stage": "https://bcg-fct.webflow.io/",
     "link_live": "",
-    "hosting": ["Webflow"],
+    "hosting": [
+      "Webflow"
+    ],
     "script_host": "Netlify",
-    "source": ["Webflow"],
+    "source": [
+      "Webflow"
+    ],
     "PIC": "Liam",
     "form_submit": "Webflow",
     "img": "/src/assets/thumb/fct.jpg",
@@ -891,9 +1123,13 @@
     "title": "Roxtaw",
     "link_stage": "https://roxtaw.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/roxtaw.jpg",
@@ -907,9 +1143,13 @@
     "title": "Arteficial",
     "link_stage": "https://arteficial.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/arteficial.jpg",
@@ -923,9 +1163,13 @@
     "title": "Berkeley",
     "link_stage": "",
     "link_live": "https://berkeleyinternational.com/",
-    "hosting": ["Hubspot"],
+    "hosting": [
+      "Hubspot"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "Noah, Kelvin",
     "form_submit": "",
     "img": "/src/assets/thumb/berkeley.jpg",
@@ -939,9 +1183,13 @@
     "title": "Metaspet",
     "link_stage": "https://vibrant-mclean-c500da.netlify.app/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/metaspets.jpg",
@@ -955,9 +1203,13 @@
     "title": "Open Banking Excellence",
     "link_stage": "",
     "link_live": "https://www.openbankingexcellence.org/",
-    "hosting": ["Wordpress"],
+    "hosting": [
+      "Wordpress"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/obe.jpg",
@@ -971,9 +1223,13 @@
     "title": "Commenty",
     "link_stage": "https://commenty.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/commenty.jpg",
@@ -987,9 +1243,13 @@
     "title": "RecruitFirst",
     "link_stage": "https://recruitfirst.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/recruitfirst.jpg",
@@ -1003,9 +1263,13 @@
     "title": "Aurora",
     "link_stage": "https://aurora.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/aurora.jpg",
@@ -1019,9 +1283,13 @@
     "title": "Crossian",
     "link_stage": "https://crossian.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/crossian.jpg",
@@ -1035,9 +1303,13 @@
     "title": "Chainfund",
     "link_stage": "https://chainfund.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/chainfund.jpg",
@@ -1051,9 +1323,13 @@
     "title": "Geniusminds",
     "link_stage": "https://geniusminds.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/geniusminds.jpg",
@@ -1067,9 +1343,13 @@
     "title": "Cyber Credit",
     "link_stage": "https://cybercredit.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/cybercredit.jpg",
@@ -1083,9 +1363,13 @@
     "title": "Maltyverse",
     "link_stage": "https://maltyverse.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/maltyverse.jpg",
@@ -1099,9 +1383,13 @@
     "title": "Codesphere",
     "link_stage": "https://codesphere.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/codesphere.jpg",
@@ -1115,9 +1403,13 @@
     "title": "Covalent",
     "link_stage": "https://covalent.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/covalent.jpg",
@@ -1131,9 +1423,13 @@
     "title": "Udashboard",
     "link_stage": "https://udashboard.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/udashboard.jpg",
@@ -1147,9 +1443,13 @@
     "title": "Weup",
     "link_stage": "https://weup.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/weup.jpg",
@@ -1163,9 +1463,13 @@
     "title": "Mirae",
     "link_stage": "https://mirae.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/mirae.jpg",
@@ -1179,9 +1483,13 @@
     "title": "Masbro",
     "link_stage": "https://masbro.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/masbro.jpg",
@@ -1195,9 +1503,13 @@
     "title": "Axum",
     "link_stage": "https://axum.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/axum.jpg",
@@ -1211,9 +1523,13 @@
     "title": "Stamped",
     "link_stage": "https://stamped.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/stamped.jpg",
@@ -1227,9 +1543,13 @@
     "title": "Montar",
     "link_stage": "https://montar.bear.plus/",
     "link_live": "",
-    "hosting": ["Netlify"],
+    "hosting": [
+      "Netlify"
+    ],
     "script_host": "",
-    "source": [""],
+    "source": [
+      ""
+    ],
     "PIC": "",
     "form_submit": "",
     "img": "/src/assets/thumb/montar.jpg",
